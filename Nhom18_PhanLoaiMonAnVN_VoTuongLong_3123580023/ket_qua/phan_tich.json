@@ -1,0 +1,306 @@
+{
+ "rq": {
+  "RQ1": {
+   "pretrained_vs_scratch_100": {
+    "so_sanh": "E1 - E2",
+    "tb_a": 0.8477651526393779,
+    "tb_b": 0.7281212782303187,
+    "chenh_tb": 0.11964387440905921,
+    "seed_chung": [
+     42,
+     43,
+     44
+    ],
+    "chenh_theo_seed": [
+     0.1235,
+     0.1203,
+     0.1151
+    ],
+    "std_chenh": 0.004205584966886992,
+    "cung_dau_moi_seed": true
+   },
+   "pretrained_vs_scratch_20": {
+    "so_sanh": "E5 - E6",
+    "tb_a": 0.7448062275732187,
+    "tb_b": 0.4175964522889384,
+    "chenh_tb": 0.3272097752842803,
+    "seed_chung": [
+     42
+    ],
+    "chenh_theo_seed": [
+     0.3272
+    ],
+    "std_chenh": null,
+    "cung_dau_moi_seed": true
+   },
+   "full_vs_cnn_nho": {
+    "so_sanh": "E1 - E0",
+    "tb_a": 0.8477651526393779,
+    "tb_b": 0.7242290829940001,
+    "chenh_tb": 0.12353606964537778,
+    "seed_chung": [
+     42
+    ],
+    "chenh_theo_seed": [
+     0.1294
+    ],
+    "std_chenh": null,
+    "cung_dau_moi_seed": true
+   },
+   "mat_khi_con_20_pretrained": {
+    "so_sanh": "E1 - E5",
+    "tb_a": 0.8477651526393779,
+    "tb_b": 0.7448062275732187,
+    "chenh_tb": 0.10295892506615922,
+    "seed_chung": [
+     42
+    ],
+    "chenh_theo_seed": [
+     0.1089
+    ],
+    "std_chenh": null,
+    "cung_dau_moi_seed": true
+   },
+   "mat_khi_con_20_scratch": {
+    "so_sanh": "E2 - E6",
+    "tb_a": 0.7281212782303187,
+    "tb_b": 0.4175964522889384,
+    "chenh_tb": 0.3105248259413803,
+    "seed_chung": [
+     42
+    ],
+    "chenh_theo_seed": [
+     0.3126
+    ],
+    "std_chenh": null,
+    "cung_dau_moi_seed": true
+   },
+   "khoang_cach_tang_khi_it_du_lieu": true
+  },
+  "RQ2": {
+   "dong_gop_augmentation": {
+    "so_sanh": "E1 - E3",
+    "tb_a": 0.8477651526393779,
+    "tb_b": 0.8303385369056725,
+    "chenh_tb": 0.01742661573370541,
+    "seed_chung": [
+     42,
+     43,
+     44
+    ],
+    "chenh_theo_seed": [
+     0.0208,
+     0.0165,
+     0.015
+    ],
+    "std_chenh": 0.002975777005645179,
+    "cung_dau_moi_seed": true
+   },
+   "dong_gop_fine_tune_toan_bo": {
+    "so_sanh": "E1 - E4",
+    "tb_a": 0.8477651526393779,
+    "tb_b": 0.6786795385279704,
+    "chenh_tb": 0.16908561411140755,
+    "seed_chung": [
+     42
+    ],
+    "chenh_theo_seed": [
+     0.175
+    ],
+    "std_chenh": null,
+    "cung_dau_moi_seed": true
+   }
+  }
+ },
+ "cap_nham_E1_seed42": [
+  {
+   "that": "Bun rieu",
+   "du_doan": "Bun bo Hue",
+   "so_anh": 27,
+   "ty_le": 0.1169
+  },
+  {
+   "that": "Hu tieu",
+   "du_doan": "Banh canh",
+   "so_anh": 18,
+   "ty_le": 0.0914
+  },
+  {
+   "that": "Banh canh",
+   "du_doan": "Hu tieu",
+   "so_anh": 17,
+   "ty_le": 0.0881
+  },
+  {
+   "that": "Pho",
+   "du_doan": "Bun bo Hue",
+   "so_anh": 13,
+   "ty_le": 0.0802
+  },
+  {
+   "that": "Banh chung",
+   "du_doan": "Banh tet",
+   "so_anh": 12,
+   "ty_le": 0.1176
+  },
+  {
+   "that": "Hu tieu",
+   "du_doan": "Pho",
+   "so_anh": 12,
+   "ty_le": 0.0609
+  },
+  {
+   "that": "Bun bo Hue",
+   "du_doan": "Banh canh",
+   "so_anh": 11,
+   "ty_le": 0.0359
+  },
+  {
+   "that": "Bun bo Hue",
+   "du_doan": "Bun rieu",
+   "so_anh": 11,
+   "ty_le": 0.0359
+  },
+  {
+   "that": "Banh tet",
+   "du_doan": "Banh chung",
+   "so_anh": 10,
+   "ty_le": 0.0725
+  },
+  {
+   "that": "Bun bo Hue",
+   "du_doan": "Pho",
+   "so_anh": 9,
+   "ty_le": 0.0294
+  }
+ ],
+ "f1_theo_lop": {
+  "Banh canh": {
+   "E1": 0.6686,
+   "E2": 0.4768
+  },
+  "Hu tieu": {
+   "E1": 0.6937,
+   "E2": 0.5623
+  },
+  "Banh duc": {
+   "E1": 0.711,
+   "E2": 0.4606
+  },
+  "Pho": {
+   "E1": 0.7562,
+   "E2": 0.6602
+  },
+  "Nem chua": {
+   "E1": 0.7781,
+   "E2": 0.68
+  },
+  "Banh bot loc": {
+   "E1": 0.7893,
+   "E2": 0.659
+  },
+  "Banh chung": {
+   "E1": 0.8018,
+   "E2": 0.6439
+  },
+  "Bun bo Hue": {
+   "E1": 0.8052,
+   "E2": 0.7296
+  },
+  "Bun rieu": {
+   "E1": 0.8083,
+   "E2": 0.698
+  },
+  "Bun thit nuong": {
+   "E1": 0.8183,
+   "E2": 0.6997
+  },
+  "Bun mam": {
+   "E1": 0.8199,
+   "E2": 0.7197
+  },
+  "Canh chua": {
+   "E1": 0.8209,
+   "E2": 0.7004
+  },
+  "Banh tet": {
+   "E1": 0.8244,
+   "E2": 0.6681
+  },
+  "Banh cuon": {
+   "E1": 0.838,
+   "E2": 0.7022
+  },
+  "Cao lau": {
+   "E1": 0.8446,
+   "E2": 0.6959
+  },
+  "Banh gio": {
+   "E1": 0.8585,
+   "E2": 0.7805
+  },
+  "Banh beo": {
+   "E1": 0.873,
+   "E2": 0.7946
+  },
+  "Mi quang": {
+   "E1": 0.8847,
+   "E2": 0.7321
+  },
+  "Banh trang nuong": {
+   "E1": 0.8912,
+   "E2": 0.7667
+  },
+  "Banh can": {
+   "E1": 0.8934,
+   "E2": 0.7621
+  },
+  "Banh xeo": {
+   "E1": 0.8956,
+   "E2": 0.8061
+  },
+  "Banh khot": {
+   "E1": 0.9029,
+   "E2": 0.7772
+  },
+  "Chao long": {
+   "E1": 0.9063,
+   "E2": 0.741
+  },
+  "Com tam": {
+   "E1": 0.9236,
+   "E2": 0.8349
+  },
+  "Goi cuon": {
+   "E1": 0.9256,
+   "E2": 0.8274
+  },
+  "Banh pia": {
+   "E1": 0.9265,
+   "E2": 0.8387
+  },
+  "Ca kho to": {
+   "E1": 0.927,
+   "E2": 0.8645
+  },
+  "Banh mi": {
+   "E1": 0.9343,
+   "E2": 0.8716
+  },
+  "Xoi xeo": {
+   "E1": 0.9501,
+   "E2": 0.8162
+  },
+  "Bun dau mam tom": {
+   "E1": 0.9617,
+   "E2": 0.8738
+  }
+ },
+ "lop_yeu_nhat_E1": [
+  "Banh canh",
+  "Hu tieu",
+  "Banh duc",
+  "Pho",
+  "Nem chua"
+ ]
+}

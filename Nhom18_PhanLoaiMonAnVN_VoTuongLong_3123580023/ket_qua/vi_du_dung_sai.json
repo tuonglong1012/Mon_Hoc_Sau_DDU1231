@@ -1,0 +1,86 @@
+[
+ {
+  "anh": "Test/Bun rieu/874.jpg",
+  "that": "Bun rieu",
+  "du_doan": "Bun rieu",
+  "xac_suat": 0.9846,
+  "dung": true
+ },
+ {
+  "anh": "Test/Canh chua/537.jpg",
+  "that": "Canh chua",
+  "du_doan": "Canh chua",
+  "xac_suat": 0.9911,
+  "dung": true
+ },
+ {
+  "anh": "Test/Pho/262.jpg",
+  "that": "Pho",
+  "du_doan": "Pho",
+  "xac_suat": 0.9963,
+  "dung": true
+ },
+ {
+  "anh": "Test/Hu tieu/100.jpg",
+  "that": "Hu tieu",
+  "du_doan": "Hu tieu",
+  "xac_suat": 0.9992,
+  "dung": true
+ },
+ {
+  "anh": "Test/Banh trang nuong/763.jpg",
+  "that": "Banh trang nuong",
+  "du_doan": "Banh trang nuong",
+  "xac_suat": 0.9811,
+  "dung": true
+ },
+ {
+  "anh": "Test/Banh can/413.jpg",
+  "that": "Banh can",
+  "du_doan": "Banh can",
+  "xac_suat": 0.9903,
+  "dung": true
+ },
+ {
+  "anh": "Test/Bun rieu/412.jpg",
+  "that": "Bun rieu",
+  "du_doan": "Bun bo Hue",
+  "xac_suat": 0.9384,
+  "dung": false
+ },
+ {
+  "anh": "Test/Hu tieu/15.jpg",
+  "that": "Hu tieu",
+  "du_doan": "Banh canh",
+  "xac_suat": 0.9705,
+  "dung": false
+ },
+ {
+  "anh": "Test/Banh canh/430.jpg",
+  "that": "Banh canh",
+  "du_doan": "Hu tieu",
+  "xac_suat": 0.7913,
+  "dung": false
+ },
+ {
+  "anh": "Test/Pho/762.jpg",
+  "that": "Pho",
+  "du_doan": "Bun bo Hue",
+  "xac_suat": 0.9088,
+  "dung": false
+ },
+ {
+  "anh": "Test/Banh chung/322.jpg",
+  "that": "Banh chung",
+  "du_doan": "Banh tet",
+  "xac_suat": 0.8604,
+  "dung": false
+ },
+ {
+  "anh": "Test/Hu tieu/520.jpg",
+  "that": "Hu tieu",
+  "du_doan": "Pho",
+  "xac_suat": 0.9044,
+  "dung": false
+ }
+]

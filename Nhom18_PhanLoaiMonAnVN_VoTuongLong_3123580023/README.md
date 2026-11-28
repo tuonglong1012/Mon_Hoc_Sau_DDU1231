@@ -21,6 +21,19 @@
 
 Cố định: cùng split, ảnh 224×224, AdamW (lr 1e-3, weight decay 0.05), OneCycle, label smoothing 0.1, batch 64, tối đa 15 epoch, early stopping theo Macro-F1 val (kiên nhẫn 4), mixed precision. Test chỉ dùng đánh giá cuối.
 
+## Kết quả (test, Kaggle T4)
+| Mã | Thí nghiệm | Macro-F1 | Accuracy |
+|---|---|---|---|
+| E0 | CNN nhỏ | 0.7242 | 0.7294 |
+| E1 | Full (3 seed) | 0.8478 ± 0.0052 | 0.8472 ± 0.0048 |
+| E2 | −pretrained (3 seed) | 0.7281 ± 0.0040 | 0.7331 ± 0.0044 |
+| E3 | −augmentation (3 seed) | 0.8303 ± 0.0028 | 0.8305 ± 0.0020 |
+| E4 | Đóng băng backbone | 0.6787 | 0.6821 |
+| E5 | Full, 20% train | 0.7448 | 0.7460 |
+| E6 | −pretrained, 20% train | 0.4176 | 0.4327 |
+
+Chi tiết: [ket_qua/bang_tong_hop.csv](ket_qua/bang_tong_hop.csv), [ket_qua/phan_tich.json](ket_qua/phan_tich.json), hình trong `hinh/`.
+
 ## Dữ liệu
 - **30VNFoods** – 25 136 ảnh, 30 món – Kaggle [`quandang/vietnamese-foods`](https://www.kaggle.com/datasets/quandang/vietnamese-foods), giấy phép CC BY-NC-SA 4.0. Bài báo gốc: [IEEE 9530774](https://ieeexplore.ieee.org/abstract/document/9530774), GitHub [ds4v/30VNFoods](https://github.com/ds4v/30VNFoods).
 - Giữ Train / Validate / Test gốc; loại ảnh lỗi và ảnh gần trùng (dHash 64 bit, Hamming ≤ 3) theo thứ tự ưu tiên test > val > train → [du_lieu_chia/chia_du_lieu.csv](du_lieu_chia/chia_du_lieu.csv) (cột `tap`, `ly_do_loai`, `trung_voi`, `tap_con` cho tập 20%).
@@ -36,6 +49,8 @@ Cố định: cùng split, ảnh 224×224, AdamW (lr 1e-3, weight decay 0.05), O
 | `huan_luyen.py` | Vòng huấn luyện, early stopping, checkpoint, log CSV, đo độ trễ |
 | `danh_gia.py` | Accuracy, Macro-F1, Balanced Accuracy, Top-5, ma trận nhầm lẫn |
 | `chay_thi_nghiem.py` | Chạy các thí nghiệm theo mã + seed, tổng hợp `tong_hop.csv` |
+| `phan_tich.py` | Bảng mean ± std, trả lời RQ, đường học, ma trận nhầm lẫn, F1 theo lớp |
+| `grad_cam.py` | Ví dụ đúng/sai và Grad-CAM (E1 so với E2), tải ảnh mẫu từ Kaggle |
 | `kaggle/eda_chia/` | Kernel Kaggle chạy tách dữ liệu + EDA |
 | `kaggle/huan_luyen/` | Kernel Kaggle GPU chạy huấn luyện |
 | `du_lieu_chia/` | File chia dữ liệu + thống kê |
@@ -51,6 +66,8 @@ python tach_du_lieu.py --du_lieu <thu_muc_dataset>
 python eda.py --du_lieu <thu_muc_dataset>
 python chay_thi_nghiem.py --du_lieu <thu_muc_dataset>
 python chay_thi_nghiem.py --du_lieu <thu_muc_dataset> --thi_nghiem E1 --seed 42
+python phan_tich.py
+python grad_cam.py
 ```
 
 Chạy trên Kaggle từ máy cá nhân (cần `~/.kaggle/kaggle.json`):
