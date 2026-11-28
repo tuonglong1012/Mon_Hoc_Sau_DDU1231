@@ -1,0 +1,16 @@
+{
+  "id": "vtnglong/nhom18-mon-an-vn-eda-chia",
+  "title": "nhom18-mon-an-vn-eda-chia",
+  "code_file": "chay.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_tpu": "false",
+  "enable_internet": "true",
+  "machine_shape": "",
+  "dataset_sources": ["quandang/vietnamese-foods"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
