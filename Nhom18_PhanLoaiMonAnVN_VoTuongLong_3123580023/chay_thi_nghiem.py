@@ -38,6 +38,7 @@ if __name__ == "__main__":
     ts.add_argument("--seed", nargs="*", type=int, default=None)
     ts.add_argument("--so_epoch", type=int, default=SO_EPOCH)
     ts.add_argument("--gioi_han", type=int, default=0)
+    ts.add_argument("--bo_qua", nargs="*", default=[])
     ts.add_argument("--file_dem", default="/tmp/bo_nho_dem_anh.npy")
     ts.add_argument("--tien_trinh", type=int, default=4)
     tham_so = ts.parse_args()
@@ -50,7 +51,7 @@ if __name__ == "__main__":
     for ma in tham_so.thi_nghiem:
         for seed in (tham_so.seed or KE_HOACH_SEED[ma]):
             thu_muc = Path(tham_so.ra) / f"{ma}_seed{seed}"
-            if (thu_muc / "ket_qua.json").exists():
+            if (thu_muc / "ket_qua.json").exists() or thu_muc.name in tham_so.bo_qua:
                 continue
             k = chay(ma, seed, bang, mang, thu_muc, tham_so.so_epoch, lop)
             print(f"XONG {ma} seed{seed} test_f1 {k['test']['macro_f1']:.4f} acc {k['test']['accuracy']:.4f}",

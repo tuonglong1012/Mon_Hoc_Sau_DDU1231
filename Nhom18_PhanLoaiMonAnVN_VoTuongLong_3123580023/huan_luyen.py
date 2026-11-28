@@ -25,7 +25,7 @@ def dat_seed(seed):
 
 def tao_loader(tap, xao_tron, seed, thiet_bi):
     may_sinh = torch.Generator().manual_seed(seed)
-    return DataLoader(tap, batch_size=BATCH, shuffle=xao_tron, drop_last=xao_tron, num_workers=SO_LUONG_WORKER,
+    return DataLoader(tap, batch_size=BATCH, shuffle=xao_tron, drop_last=xao_tron and len(tap) > BATCH, num_workers=SO_LUONG_WORKER,
                       pin_memory=thiet_bi.type == "cuda", persistent_workers=SO_LUONG_WORKER > 0,
                       generator=may_sinh)
 
