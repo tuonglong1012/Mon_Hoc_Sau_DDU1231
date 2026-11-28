@@ -1,0 +1,167 @@
+{
+ "so_anh_moi_lop": {
+  "Banh pia": {
+   "train": 305,
+   "val": 43,
+   "test": 89
+  },
+  "Banh chung": {
+   "train": 329,
+   "val": 48,
+   "test": 102
+  },
+  "Xoi xeo": {
+   "train": 365,
+   "val": 51,
+   "test": 105
+  },
+  "Nem chua": {
+   "train": 372,
+   "val": 54,
+   "test": 109
+  },
+  "Cao lau": {
+   "train": 426,
+   "val": 62,
+   "test": 124
+  },
+  "Banh gio": {
+   "train": 440,
+   "val": 63,
+   "test": 129
+  },
+  "Banh beo": {
+   "train": 442,
+   "val": 65,
+   "test": 129
+  },
+  "Banh duc": {
+   "train": 457,
+   "val": 66,
+   "test": 133
+  },
+  "Ca kho to": {
+   "train": 465,
+   "val": 65,
+   "test": 136
+  },
+  "Banh tet": {
+   "train": 472,
+   "val": 68,
+   "test": 138
+  },
+  "Banh bot loc": {
+   "train": 482,
+   "val": 72,
+   "test": 144
+  },
+  "Banh can": {
+   "train": 510,
+   "val": 74,
+   "test": 149
+  },
+  "Bun thit nuong": {
+   "train": 518,
+   "val": 75,
+   "test": 150
+  },
+  "Bun mam": {
+   "train": 540,
+   "val": 77,
+   "test": 155
+  },
+  "Banh trang nuong": {
+   "train": 545,
+   "val": 80,
+   "test": 159
+  },
+  "Pho": {
+   "train": 548,
+   "val": 81,
+   "test": 162
+  },
+  "Canh chua": {
+   "train": 565,
+   "val": 83,
+   "test": 165
+  },
+  "Banh khot": {
+   "train": 576,
+   "val": 83,
+   "test": 167
+  },
+  "Goi cuon": {
+   "train": 589,
+   "val": 84,
+   "test": 172
+  },
+  "Mi quang": {
+   "train": 589,
+   "val": 88,
+   "test": 177
+  },
+  "Bun dau mam tom": {
+   "train": 639,
+   "val": 92,
+   "test": 184
+  },
+  "Com tam": {
+   "train": 648,
+   "val": 93,
+   "test": 189
+  },
+  "Banh canh": {
+   "train": 662,
+   "val": 97,
+   "test": 193
+  },
+  "Hu tieu": {
+   "train": 676,
+   "val": 96,
+   "test": 197
+  },
+  "Chao long": {
+   "train": 742,
+   "val": 107,
+   "test": 215
+  },
+  "Banh cuon": {
+   "train": 788,
+   "val": 113,
+   "test": 228
+  },
+  "Bun rieu": {
+   "train": 799,
+   "val": 114,
+   "test": 231
+  },
+  "Banh xeo": {
+   "train": 810,
+   "val": 117,
+   "test": 235
+  },
+  "Banh mi": {
+   "train": 919,
+   "val": 133,
+   "test": 268
+  },
+  "Bun bo Hue": {
+   "train": 1051,
+   "val": 151,
+   "test": 306
+  }
+ },
+ "train_it_nhat": {
+  "lop": "Banh pia",
+  "so": 305
+ },
+ "train_nhieu_nhat": {
+  "lop": "Bun bo Hue",
+  "so": 1051
+ },
+ "ty_le_mat_can_bang": 3.45,
+ "rong_trung_vi": 1000.0,
+ "cao_trung_vi": 720.0,
+ "canh_ngan_nho_nhat": 83,
+ "ty_le_anh_nho_hon_224": 0.0138
+}

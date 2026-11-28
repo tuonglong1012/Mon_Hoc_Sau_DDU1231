@@ -1,0 +1,59 @@
+{
+ "thu_muc_anh": "Images",
+ "tong_anh": 25136,
+ "so_lop": 30,
+ "lop": [
+  "Banh beo",
+  "Banh bot loc",
+  "Banh can",
+  "Banh canh",
+  "Banh chung",
+  "Banh cuon",
+  "Banh duc",
+  "Banh gio",
+  "Banh khot",
+  "Banh mi",
+  "Banh pia",
+  "Banh tet",
+  "Banh trang nuong",
+  "Banh xeo",
+  "Bun bo Hue",
+  "Bun dau mam tom",
+  "Bun mam",
+  "Bun rieu",
+  "Bun thit nuong",
+  "Ca kho to",
+  "Canh chua",
+  "Cao lau",
+  "Chao long",
+  "Com tam",
+  "Goi cuon",
+  "Hu tieu",
+  "Mi quang",
+  "Nem chua",
+  "Pho",
+  "Xoi xeo"
+ ],
+ "co_val_goc": true,
+ "so_anh_theo_tap_goc": {
+  "train": 17581,
+  "test": 5040,
+  "val": 2515
+ },
+ "so_anh_theo_tap": {
+  "train": 17269,
+  "test": 5040,
+  "val": 2495,
+  "loai": 332
+ },
+ "ly_do_loai": {
+  "trung_train_val_test": 170,
+  "trung_trong_train": 142,
+  "trung_val_test": 16,
+  "trung_trong_val": 4
+ },
+ "trung_trong_test_giu_nguyen": 18,
+ "so_anh_tap_con": 3453,
+ "nguong_hamming": 3,
+ "seed": 42
+}
