@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.docx
+data/
+checkpoints/
+*.pt
+*.pth
