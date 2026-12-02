@@ -1,0 +1,14 @@
+{
+ "uname": "Linux fd05410aa98f 6.18.55+ #1 SMP Thu Oct 22 16:37:21 UTC 2026 x86_64 x86_64",
+ "python": "3.13.16",
+ "so_cpu": 4,
+ "o_dia_trong_GB": 18.7,
+ "torch": "2.11.0+cu130",
+ "cuda": true,
+ "gpu": [
+  "Tesla T4",
+  "Tesla T4"
+ ],
+ "ram_GB": 31.3,
+ "luu_nap_checkpoint_dung": true
+}

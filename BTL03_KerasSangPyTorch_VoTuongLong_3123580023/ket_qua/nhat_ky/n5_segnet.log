@@ -1,0 +1,109 @@
+x_train: (2450, 1, 96, 96) y_train: (2450, 96, 96) x_test: (1050, 1, 96, 96) y_test: (1050, 96, 96)
+Layer                       Type                Output shape                 Param #
+encoding_layers.0           Conv2d              (1, 64, 96, 96)                  640
+encoding_layers.1           BatchNorm2d         (1, 64, 96, 96)                  128
+encoding_layers.2           ReLU                (1, 64, 96, 96)                    0
+encoding_layers.3           Conv2d              (1, 64, 96, 96)               36,928
+encoding_layers.4           BatchNorm2d         (1, 64, 96, 96)                  128
+encoding_layers.5           ReLU                (1, 64, 96, 96)                    0
+encoding_layers.6           MaxPool2d           (1, 64, 48, 48)                    0
+encoding_layers.7           Conv2d              (1, 128, 48, 48)              73,856
+encoding_layers.8           BatchNorm2d         (1, 128, 48, 48)                 256
+encoding_layers.9           ReLU                (1, 128, 48, 48)                   0
+encoding_layers.10          Conv2d              (1, 128, 48, 48)             147,584
+encoding_layers.11          BatchNorm2d         (1, 128, 48, 48)                 256
+encoding_layers.12          ReLU                (1, 128, 48, 48)                   0
+encoding_layers.13          MaxPool2d           (1, 128, 24, 24)                   0
+encoding_layers.14          Conv2d              (1, 256, 24, 24)             295,168
+encoding_layers.15          BatchNorm2d         (1, 256, 24, 24)                 512
+encoding_layers.16          ReLU                (1, 256, 24, 24)                   0
+encoding_layers.17          Conv2d              (1, 256, 24, 24)             590,080
+encoding_layers.18          BatchNorm2d         (1, 256, 24, 24)                 512
+encoding_layers.19          ReLU                (1, 256, 24, 24)                   0
+encoding_layers.20          Conv2d              (1, 256, 24, 24)             590,080
+encoding_layers.21          BatchNorm2d         (1, 256, 24, 24)                 512
+encoding_layers.22          ReLU                (1, 256, 24, 24)                   0
+encoding_layers.23          MaxPool2d           (1, 256, 12, 12)                   0
+encoding_layers.24          Conv2d              (1, 512, 12, 12)           1,180,160
+encoding_layers.25          BatchNorm2d         (1, 512, 12, 12)               1,024
+encoding_layers.26          ReLU                (1, 512, 12, 12)                   0
+encoding_layers.27          Conv2d              (1, 512, 12, 12)           2,359,808
+encoding_layers.28          BatchNorm2d         (1, 512, 12, 12)               1,024
+encoding_layers.29          ReLU                (1, 512, 12, 12)                   0
+encoding_layers.30          Conv2d              (1, 512, 12, 12)           2,359,808
+encoding_layers.31          BatchNorm2d         (1, 512, 12, 12)               1,024
+encoding_layers.32          ReLU                (1, 512, 12, 12)                   0
+encoding_layers.33          MaxPool2d           (1, 512, 6, 6)                     0
+encoding_layers.34          Conv2d              (1, 512, 6, 6)             2,359,808
+encoding_layers.35          BatchNorm2d         (1, 512, 6, 6)                 1,024
+encoding_layers.36          ReLU                (1, 512, 6, 6)                     0
+encoding_layers.37          Conv2d              (1, 512, 6, 6)             2,359,808
+encoding_layers.38          BatchNorm2d         (1, 512, 6, 6)                 1,024
+encoding_layers.39          ReLU                (1, 512, 6, 6)                     0
+encoding_layers.40          Conv2d              (1, 512, 6, 6)             2,359,808
+encoding_layers.41          BatchNorm2d         (1, 512, 6, 6)                 1,024
+encoding_layers.42          ReLU                (1, 512, 6, 6)                     0
+encoding_layers.43          MaxPool2d           (1, 512, 3, 3)                     0
+decoding_layers.0           Upsample            (1, 512, 6, 6)                     0
+decoding_layers.1           Conv2d              (1, 512, 6, 6)             2,359,808
+decoding_layers.2           BatchNorm2d         (1, 512, 6, 6)                 1,024
+decoding_layers.3           ReLU                (1, 512, 6, 6)                     0
+decoding_layers.4           Conv2d              (1, 512, 6, 6)             2,359,808
+decoding_layers.5           BatchNorm2d         (1, 512, 6, 6)                 1,024
+decoding_layers.6           ReLU                (1, 512, 6, 6)                     0
+decoding_layers.7           Conv2d              (1, 512, 6, 6)             2,359,808
+decoding_layers.8           BatchNorm2d         (1, 512, 6, 6)                 1,024
+decoding_layers.9           ReLU                (1, 512, 6, 6)                     0
+decoding_layers.10          Upsample            (1, 512, 12, 12)                   0
+decoding_layers.11          Conv2d              (1, 512, 12, 12)           2,359,808
+decoding_layers.12          BatchNorm2d         (1, 512, 12, 12)               1,024
+decoding_layers.13          ReLU                (1, 512, 12, 12)                   0
+decoding_layers.14          Conv2d              (1, 512, 12, 12)           2,359,808
+decoding_layers.15          BatchNorm2d         (1, 512, 12, 12)               1,024
+decoding_layers.16          ReLU                (1, 512, 12, 12)                   0
+decoding_layers.17          Conv2d              (1, 256, 12, 12)           1,179,904
+decoding_layers.18          BatchNorm2d         (1, 256, 12, 12)                 512
+decoding_layers.19          ReLU                (1, 256, 12, 12)                   0
+decoding_layers.20          Upsample            (1, 256, 24, 24)                   0
+decoding_layers.21          Conv2d              (1, 256, 24, 24)             590,080
+decoding_layers.22          BatchNorm2d         (1, 256, 24, 24)                 512
+decoding_layers.23          ReLU                (1, 256, 24, 24)                   0
+decoding_layers.24          Conv2d              (1, 256, 24, 24)             590,080
+decoding_layers.25          BatchNorm2d         (1, 256, 24, 24)                 512
+decoding_layers.26          ReLU                (1, 256, 24, 24)                   0
+decoding_layers.27          Conv2d              (1, 128, 24, 24)             295,040
+decoding_layers.28          BatchNorm2d         (1, 128, 24, 24)                 256
+decoding_layers.29          ReLU                (1, 128, 24, 24)                   0
+decoding_layers.30          Upsample            (1, 128, 48, 48)                   0
+decoding_layers.31          Conv2d              (1, 128, 48, 48)             147,584
+decoding_layers.32          BatchNorm2d         (1, 128, 48, 48)                 256
+decoding_layers.33          ReLU                (1, 128, 48, 48)                   0
+decoding_layers.34          Conv2d              (1, 64, 48, 48)               73,792
+decoding_layers.35          BatchNorm2d         (1, 64, 48, 48)                  128
+decoding_layers.36          ReLU                (1, 64, 48, 48)                    0
+decoding_layers.37          Upsample            (1, 64, 96, 96)                    0
+decoding_layers.38          Conv2d              (1, 64, 96, 96)               36,928
+decoding_layers.39          BatchNorm2d         (1, 64, 96, 96)                  128
+decoding_layers.40          ReLU                (1, 64, 96, 96)                    0
+decoding_layers.41          Conv2d              (1, 7, 96, 96)                   455
+decoding_layers.42          BatchNorm2d         (1, 7, 96, 96)                    14
+Total params: 29,442,325  (trainable: 29,442,325)
+Epoch 1/15 - 29.0s - loss: 1.2011 - val_loss: 1.1672 - acc: 0.6661 - val_acc: 0.6899
+Epoch 2/15 - 29.6s - loss: 0.9029 - val_loss: 1.0482 - acc: 0.7993 - val_acc: 0.7298
+Epoch 3/15 - 30.7s - loss: 0.7710 - val_loss: 0.9170 - acc: 0.8473 - val_acc: 0.7759
+Epoch 4/15 - 31.7s - loss: 0.6897 - val_loss: 0.8866 - acc: 0.8722 - val_acc: 0.7813
+Epoch 5/15 - 31.1s - loss: 0.6324 - val_loss: 0.8817 - acc: 0.8864 - val_acc: 0.7787
+Epoch 6/15 - 31.1s - loss: 0.5826 - val_loss: 0.8022 - acc: 0.8977 - val_acc: 0.8023
+Epoch 7/15 - 31.4s - loss: 0.5466 - val_loss: 0.8014 - acc: 0.9039 - val_acc: 0.7996
+Epoch 8/15 - 31.2s - loss: 0.5080 - val_loss: 0.7957 - acc: 0.9112 - val_acc: 0.7983
+Epoch 9/15 - 31.2s - loss: 0.4831 - val_loss: 0.7567 - acc: 0.9138 - val_acc: 0.8069
+Epoch 10/15 - 31.2s - loss: 0.4538 - val_loss: 0.8671 - acc: 0.9186 - val_acc: 0.7707
+Epoch 11/15 - 31.2s - loss: 0.4331 - val_loss: 0.7495 - acc: 0.9201 - val_acc: 0.7999
+Epoch 12/15 - 31.3s - loss: 0.4062 - val_loss: 0.7219 - acc: 0.9247 - val_acc: 0.8080
+Epoch 13/15 - 31.3s - loss: 0.3869 - val_loss: 0.7254 - acc: 0.9267 - val_acc: 0.8045
+Epoch 14/15 - 31.3s - loss: 0.3697 - val_loss: 0.7305 - acc: 0.9284 - val_acc: 0.7988
+Epoch 15/15 - 31.3s - loss: 0.3515 - val_loss: 0.6965 - acc: 0.9305 - val_acc: 0.8101
+> training time is 7.7398 minutes
+Test loss: 0.6965164539927527
+Test accuracy: 0.8100635614849272
+IoU per class: [0.7034, 0.5608, 0.5914, 0.407, 0.4148, 0.4472, 0.8589]

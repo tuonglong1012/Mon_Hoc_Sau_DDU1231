@@ -1,0 +1,72 @@
+> training time is 0.0104 minutes
+A = 100: train MSE = 0.055961, test MSE = 0.057642
+> training time is 0.0075 minutes
+A = 200: train MSE = 0.047986, test MSE = 0.049430
+> training time is 0.0102 minutes
+A = 300: train MSE = 0.025763, test MSE = 0.027099
+> training time is 0.0132 minutes
+A = 400: train MSE = 0.016551, test MSE = 0.017423
+> training time is 0.0144 minutes
+A = 500: train MSE = 0.015459, test MSE = 0.016233
+> training time is 0.0167 minutes
+A = 600: train MSE = 0.010537, test MSE = 0.011114
+> training time is 0.0197 minutes
+A = 700: train MSE = 0.008792, test MSE = 0.009343
+> training time is 0.0214 minutes
+A = 800: train MSE = 0.010425, test MSE = 0.011053
+> training time is 0.0238 minutes
+A = 900: train MSE = 0.007989, test MSE = 0.008484
+> training time is 0.0251 minutes
+A = 1000: train MSE = 0.007391, test MSE = 0.007866
+> training time is 0.0219 minutes
+B = 8: train MSE = 0.018077, test MSE = 0.019163
+> training time is 0.0222 minutes
+B = 16: train MSE = 0.010437, test MSE = 0.011183
+> training time is 0.0225 minutes
+B = 32: train MSE = 0.005102, test MSE = 0.005490
+> training time is 0.0228 minutes
+B = 64: train MSE = 0.002773, test MSE = 0.002940
+> training time is 0.0216 minutes
+B = 128: train MSE = 0.001822, test MSE = 0.001864
+> training time is 0.0214 minutes
+B = 256: train MSE = 0.001534, test MSE = 0.001510
+> training time is 0.0214 minutes
+B = 512: train MSE = 0.001424, test MSE = 0.001354
+> training time is 0.0022 minutes
+C = 10: train MSE = 0.012392, test MSE = 0.013084
+> training time is 0.0044 minutes
+C = 20: train MSE = 0.006480, test MSE = 0.006893
+> training time is 0.0063 minutes
+C = 30: train MSE = 0.003947, test MSE = 0.004207
+> training time is 0.0084 minutes
+C = 40: train MSE = 0.003476, test MSE = 0.003719
+> training time is 0.0106 minutes
+C = 50: train MSE = 0.002664, test MSE = 0.002812
+> training time is 0.0130 minutes
+C = 60: train MSE = 0.002406, test MSE = 0.002527
+> training time is 0.0154 minutes
+C = 70: train MSE = 0.002310, test MSE = 0.002423
+> training time is 0.0177 minutes
+C = 80: train MSE = 0.001997, test MSE = 0.002067
+> training time is 0.0200 minutes
+C = 90: train MSE = 0.001935, test MSE = 0.001996
+> training time is 0.0224 minutes
+C = 100: train MSE = 0.001834, test MSE = 0.001877
+> training time is 0.0250 minutes
+C = 110: train MSE = 0.001780, test MSE = 0.001814
+> training time is 0.0278 minutes
+C = 120: train MSE = 0.001698, test MSE = 0.001715
+> training time is 0.0292 minutes
+C = 130: train MSE = 0.001700, test MSE = 0.001717
+> training time is 0.0310 minutes
+C = 140: train MSE = 0.001619, test MSE = 0.001620
+> training time is 0.0340 minutes
+C = 150: train MSE = 0.001608, test MSE = 0.001606
+> training time is 0.0357 minutes
+C = 160: train MSE = 0.001604, test MSE = 0.001598
+> training time is 0.0371 minutes
+C = 170: train MSE = 0.001563, test MSE = 0.001546
+> training time is 0.0401 minutes
+C = 180: train MSE = 0.001577, test MSE = 0.001562
+> training time is 0.0417 minutes
+C = 190: train MSE = 0.001560, test MSE = 0.001537

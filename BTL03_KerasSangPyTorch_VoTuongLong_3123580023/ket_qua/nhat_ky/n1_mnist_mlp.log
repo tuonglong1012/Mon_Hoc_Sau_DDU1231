@@ -1,0 +1,48 @@
+  0%|          | 0.00/9.91M [00:00<?, ?B/s]  4%|▎         | 360k/9.91M [00:00<00:03, 3.04MB/s] 46%|████▌     | 4.52M/9.91M [00:00<00:00, 21.9MB/s]100%|██████████| 9.91M/9.91M [00:00<00:00, 36.4MB/s]
+  0%|          | 0.00/28.9k [00:00<?, ?B/s]100%|██████████| 28.9k/28.9k [00:00<00:00, 982kB/s]
+  0%|          | 0.00/1.65M [00:00<?, ?B/s] 16%|█▌        | 262k/1.65M [00:00<00:00, 2.20MB/s]100%|██████████| 1.65M/1.65M [00:00<00:00, 9.13MB/s]
+  0%|          | 0.00/4.54k [00:00<?, ?B/s]100%|██████████| 4.54k/4.54k [00:00<00:00, 16.0MB/s]
+60000 train samples
+10000 test samples
+Layer                       Type                Output shape                 Param #
+flatten                     Flatten             (1, 784)                           0
+fc1                         Linear              (1, 512)                     401,920
+dropout1                    Dropout             (1, 512)                           0
+fc2                         Linear              (1, 512)                     262,656
+dropout2                    Dropout             (1, 512)                           0
+fc3_10ways_softmax          Linear              (1, 10)                        5,130
+Total params: 669,706  (trainable: 669,706)
+Epoch 1/30 - 1.6s - loss: 1.2124 - val_loss: 0.5442 - acc: 0.6852 - val_acc: 0.8643
+Epoch 2/30 - 1.2s - loss: 0.5336 - val_loss: 0.3806 - acc: 0.8491 - val_acc: 0.8961
+Epoch 3/30 - 1.2s - loss: 0.4263 - val_loss: 0.3257 - acc: 0.8748 - val_acc: 0.9092
+Epoch 4/30 - 1.2s - loss: 0.3781 - val_loss: 0.2965 - acc: 0.8899 - val_acc: 0.9156
+Epoch 5/30 - 1.2s - loss: 0.3471 - val_loss: 0.2766 - acc: 0.8999 - val_acc: 0.9216
+Epoch 6/30 - 1.2s - loss: 0.3211 - val_loss: 0.2579 - acc: 0.9065 - val_acc: 0.9270
+Epoch 7/30 - 1.2s - loss: 0.3002 - val_loss: 0.2430 - acc: 0.9134 - val_acc: 0.9302
+Epoch 8/30 - 1.2s - loss: 0.2849 - val_loss: 0.2316 - acc: 0.9171 - val_acc: 0.9339
+Epoch 9/30 - 1.2s - loss: 0.2707 - val_loss: 0.2203 - acc: 0.9213 - val_acc: 0.9367
+Epoch 10/30 - 1.2s - loss: 0.2568 - val_loss: 0.2110 - acc: 0.9268 - val_acc: 0.9397
+Epoch 11/30 - 1.2s - loss: 0.2469 - val_loss: 0.2023 - acc: 0.9288 - val_acc: 0.9397
+Epoch 12/30 - 1.2s - loss: 0.2365 - val_loss: 0.1944 - acc: 0.9312 - val_acc: 0.9424
+Epoch 13/30 - 1.2s - loss: 0.2257 - val_loss: 0.1863 - acc: 0.9343 - val_acc: 0.9453
+Epoch 14/30 - 1.2s - loss: 0.2178 - val_loss: 0.1796 - acc: 0.9370 - val_acc: 0.9470
+Epoch 15/30 - 1.2s - loss: 0.2101 - val_loss: 0.1726 - acc: 0.9390 - val_acc: 0.9497
+Epoch 16/30 - 1.2s - loss: 0.2023 - val_loss: 0.1684 - acc: 0.9416 - val_acc: 0.9504
+Epoch 17/30 - 1.2s - loss: 0.1953 - val_loss: 0.1613 - acc: 0.9431 - val_acc: 0.9522
+Epoch 18/30 - 1.2s - loss: 0.1888 - val_loss: 0.1571 - acc: 0.9452 - val_acc: 0.9528
+Epoch 19/30 - 1.2s - loss: 0.1830 - val_loss: 0.1519 - acc: 0.9469 - val_acc: 0.9547
+Epoch 20/30 - 1.2s - loss: 0.1766 - val_loss: 0.1477 - acc: 0.9482 - val_acc: 0.9556
+Epoch 21/30 - 1.2s - loss: 0.1726 - val_loss: 0.1434 - acc: 0.9503 - val_acc: 0.9561
+Epoch 22/30 - 1.2s - loss: 0.1674 - val_loss: 0.1393 - acc: 0.9514 - val_acc: 0.9575
+Epoch 23/30 - 1.2s - loss: 0.1623 - val_loss: 0.1373 - acc: 0.9527 - val_acc: 0.9574
+Epoch 24/30 - 1.2s - loss: 0.1583 - val_loss: 0.1327 - acc: 0.9537 - val_acc: 0.9593
+Epoch 25/30 - 1.3s - loss: 0.1543 - val_loss: 0.1296 - acc: 0.9543 - val_acc: 0.9606
+Epoch 26/30 - 1.2s - loss: 0.1515 - val_loss: 0.1258 - acc: 0.9559 - val_acc: 0.9615
+Epoch 27/30 - 1.2s - loss: 0.1468 - val_loss: 0.1241 - acc: 0.9571 - val_acc: 0.9630
+Epoch 28/30 - 1.2s - loss: 0.1442 - val_loss: 0.1216 - acc: 0.9583 - val_acc: 0.9631
+Epoch 29/30 - 1.2s - loss: 0.1415 - val_loss: 0.1187 - acc: 0.9583 - val_acc: 0.9647
+Epoch 30/30 - 1.2s - loss: 0.1372 - val_loss: 0.1159 - acc: 0.9601 - val_acc: 0.9649
+> training time is 0.6048 minutes
+Test loss: 0.11586294658482074
+Test accuracy: 0.9649
+input (1, 28, 28) -> fc2 (1, 512) + output (1, 10) sum = 1.0000001192092896

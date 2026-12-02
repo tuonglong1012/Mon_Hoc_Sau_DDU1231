@@ -1,0 +1,30 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796224424.332780      98 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Epoch 1/100000 - 6.6s - loss: 0.6508 - val_loss: 0.5114 - acc: 0.7855 - val_acc: 0.7885
+Epoch 2/100000 - 6.0s - loss: 0.5117 - val_loss: 0.5074 - acc: 0.7885 - val_acc: 0.7885
+Epoch 3/100000 - 6.1s - loss: 0.5086 - val_loss: 0.5015 - acc: 0.7885 - val_acc: 0.7885
+Epoch 4/100000 - 6.1s - loss: 0.5030 - val_loss: 0.4896 - acc: 0.7890 - val_acc: 0.7961
+Epoch 5/100000 - 6.2s - loss: 0.4849 - val_loss: 0.4845 - acc: 0.7939 - val_acc: 0.8040
+Epoch 6/100000 - 6.2s - loss: 0.4807 - val_loss: 0.4659 - acc: 0.7966 - val_acc: 0.8056
+Epoch 7/100000 - 6.1s - loss: 0.4650 - val_loss: 0.4576 - acc: 0.8037 - val_acc: 0.8070
+Epoch 8/100000 - 6.1s - loss: 0.4543 - val_loss: 0.4688 - acc: 0.8084 - val_acc: 0.8068
+Epoch 9/100000 - 6.1s - loss: 0.4490 - val_loss: 0.4443 - acc: 0.8121 - val_acc: 0.8133
+Epoch 10/100000 - 6.0s - loss: 0.4413 - val_loss: 0.4326 - acc: 0.8194 - val_acc: 0.8194
+Epoch 11/100000 - 6.0s - loss: 0.4327 - val_loss: 0.4406 - acc: 0.8228 - val_acc: 0.8189
+Epoch 12/100000 - 6.0s - loss: 0.4177 - val_loss: 0.4280 - acc: 0.8295 - val_acc: 0.8304
+Epoch 13/100000 - 6.0s - loss: 0.4179 - val_loss: 0.4518 - acc: 0.8301 - val_acc: 0.8155
+Epoch 14/100000 - 6.0s - loss: 0.4067 - val_loss: 0.4163 - acc: 0.8374 - val_acc: 0.8328
+Epoch 15/100000 - 6.0s - loss: 0.3991 - val_loss: 0.4124 - acc: 0.8374 - val_acc: 0.8388
+Epoch 16/100000 - 6.0s - loss: 0.3936 - val_loss: 0.4130 - acc: 0.8416 - val_acc: 0.8339
+Epoch 17/100000 - 6.0s - loss: 0.3891 - val_loss: 0.4046 - acc: 0.8420 - val_acc: 0.8355
+Epoch 18/100000 - 6.1s - loss: 0.3785 - val_loss: 0.3961 - acc: 0.8483 - val_acc: 0.8440
+Epoch 19/100000 - 6.1s - loss: 0.3804 - val_loss: 0.4029 - acc: 0.8485 - val_acc: 0.8381
+Epoch 20/100000 - 6.1s - loss: 0.3690 - val_loss: 0.4043 - acc: 0.8526 - val_acc: 0.8412
+Epoch 21/100000 - 6.1s - loss: 0.3667 - val_loss: 0.3985 - acc: 0.8516 - val_acc: 0.8415
+Epoch 22/100000 - 6.1s - loss: 0.3558 - val_loss: 0.4050 - acc: 0.8610 - val_acc: 0.8468
+Epoch 23/100000 - 6.1s - loss: 0.3474 - val_loss: 0.4028 - acc: 0.8618 - val_acc: 0.8428
+Early stopping at epoch 23
+> training time is 2.3373 minutes
+Checkpoint: 000018-0.3785-0.8483-0.3961-0.8440.pt
+Last epoch  -> val loss 0.4028, val acc 0.8428
+Best weights -> Test loss 0.3961, Test accuracy 0.8440

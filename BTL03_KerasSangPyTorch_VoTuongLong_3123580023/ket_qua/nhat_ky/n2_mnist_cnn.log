@@ -1,0 +1,57 @@
+60000 train samples
+10000 test samples
+one-hot of 2 with 3 classes: [0. 0. 1.]
+Layer                       Type                Output shape                 Param #
+conv.conv1                  Conv2d              (1, 64, 28, 28)                  640
+conv.relu1                  ReLU                (1, 64, 28, 28)                    0
+conv.pool1                  MaxPool2d           (1, 64, 14, 14)                    0
+conv.conv_dropout1          Dropout             (1, 64, 14, 14)                    0
+conv.conv2                  Conv2d              (1, 128, 14, 14)              73,856
+conv.relu2                  ReLU                (1, 128, 14, 14)                   0
+conv.pool2                  MaxPool2d           (1, 128, 7, 7)                     0
+conv.conv_dropout2          Dropout             (1, 128, 7, 7)                     0
+conv.conv3                  Conv2d              (1, 256, 7, 7)               295,168
+conv.relu3                  ReLU                (1, 256, 7, 7)                     0
+conv.pool3                  MaxPool2d           (1, 256, 3, 3)                     0
+conv.conv_dropout3          Dropout             (1, 256, 3, 3)                     0
+flatten                     Flatten             (1, 2304)                          0
+fc1                         Linear              (1, 512)                   1,180,160
+fc_dropout1                 Dropout             (1, 512)                           0
+fc2                         Linear              (1, 512)                     262,656
+fc_dropout2                 Dropout             (1, 512)                           0
+fc3_10ways_softmax          Linear              (1, 10)                        5,130
+Total params: 1,817,610  (trainable: 1,817,610)
+Epoch 1/30 - 4.8s - loss: 2.1519 - val_loss: 1.2960 - acc: 0.2609 - val_acc: 0.6458
+Epoch 2/30 - 4.4s - loss: 0.8452 - val_loss: 0.3288 - acc: 0.7163 - val_acc: 0.9053
+Epoch 3/30 - 4.6s - loss: 0.4161 - val_loss: 0.1906 - acc: 0.8662 - val_acc: 0.9412
+Epoch 4/30 - 4.5s - loss: 0.2856 - val_loss: 0.1395 - acc: 0.9087 - val_acc: 0.9558
+Epoch 5/30 - 4.5s - loss: 0.2228 - val_loss: 0.1161 - acc: 0.9307 - val_acc: 0.9628
+Epoch 6/30 - 4.5s - loss: 0.1890 - val_loss: 0.0972 - acc: 0.9402 - val_acc: 0.9680
+Epoch 7/30 - 4.5s - loss: 0.1674 - val_loss: 0.0846 - acc: 0.9483 - val_acc: 0.9722
+Epoch 8/30 - 4.6s - loss: 0.1522 - val_loss: 0.0800 - acc: 0.9529 - val_acc: 0.9734
+Epoch 9/30 - 4.6s - loss: 0.1404 - val_loss: 0.0704 - acc: 0.9558 - val_acc: 0.9762
+Epoch 10/30 - 4.6s - loss: 0.1324 - val_loss: 0.0665 - acc: 0.9586 - val_acc: 0.9786
+Epoch 11/30 - 4.6s - loss: 0.1235 - val_loss: 0.0652 - acc: 0.9614 - val_acc: 0.9786
+Epoch 12/30 - 4.6s - loss: 0.1154 - val_loss: 0.0575 - acc: 0.9640 - val_acc: 0.9814
+Epoch 13/30 - 4.6s - loss: 0.1104 - val_loss: 0.0529 - acc: 0.9656 - val_acc: 0.9824
+Epoch 14/30 - 4.7s - loss: 0.1041 - val_loss: 0.0515 - acc: 0.9671 - val_acc: 0.9831
+Epoch 15/30 - 4.6s - loss: 0.1006 - val_loss: 0.0499 - acc: 0.9675 - val_acc: 0.9845
+Epoch 16/30 - 4.6s - loss: 0.0967 - val_loss: 0.0462 - acc: 0.9698 - val_acc: 0.9843
+Epoch 17/30 - 4.6s - loss: 0.0921 - val_loss: 0.0476 - acc: 0.9708 - val_acc: 0.9844
+Epoch 18/30 - 4.6s - loss: 0.0879 - val_loss: 0.0435 - acc: 0.9717 - val_acc: 0.9850
+Epoch 19/30 - 4.6s - loss: 0.0870 - val_loss: 0.0416 - acc: 0.9725 - val_acc: 0.9850
+Epoch 20/30 - 4.6s - loss: 0.0827 - val_loss: 0.0410 - acc: 0.9738 - val_acc: 0.9862
+Epoch 21/30 - 4.6s - loss: 0.0797 - val_loss: 0.0389 - acc: 0.9751 - val_acc: 0.9873
+Epoch 22/30 - 4.6s - loss: 0.0770 - val_loss: 0.0387 - acc: 0.9756 - val_acc: 0.9875
+Epoch 23/30 - 4.6s - loss: 0.0735 - val_loss: 0.0366 - acc: 0.9765 - val_acc: 0.9874
+Epoch 24/30 - 4.6s - loss: 0.0722 - val_loss: 0.0351 - acc: 0.9768 - val_acc: 0.9877
+Epoch 25/30 - 4.6s - loss: 0.0701 - val_loss: 0.0360 - acc: 0.9781 - val_acc: 0.9881
+Epoch 26/30 - 4.6s - loss: 0.0688 - val_loss: 0.0360 - acc: 0.9777 - val_acc: 0.9875
+Epoch 27/30 - 4.6s - loss: 0.0684 - val_loss: 0.0326 - acc: 0.9790 - val_acc: 0.9883
+Epoch 28/30 - 4.6s - loss: 0.0653 - val_loss: 0.0323 - acc: 0.9788 - val_acc: 0.9883
+Epoch 29/30 - 4.6s - loss: 0.0640 - val_loss: 0.0309 - acc: 0.9795 - val_acc: 0.9890
+Epoch 30/30 - 4.6s - loss: 0.0636 - val_loss: 0.0310 - acc: 0.9798 - val_acc: 0.9887
+> training time is 2.2903 minutes
+Test loss: 0.03095727046020329
+Test accuracy: 0.9887
+fc2 features: (60000, 512) GAP(pool3) features: (60000, 256)

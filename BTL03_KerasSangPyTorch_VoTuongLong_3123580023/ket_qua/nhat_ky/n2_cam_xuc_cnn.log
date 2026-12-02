@@ -1,0 +1,42 @@
+x_training (28709, 1, 48, 48) x_testing (3589, 1, 48, 48)
+Layer                       Type                Output shape                 Param #
+net.conv1_1                 Conv2d              (1, 64, 48, 48)                  640
+net.relu_conv1_1            ReLU                (1, 64, 48, 48)                    0
+net.conv1_2                 Conv2d              (1, 64, 46, 46)               36,928
+net.relu_conv1_2            ReLU                (1, 64, 46, 46)                    0
+net.pool1                   MaxPool2d           (1, 64, 23, 23)                    0
+net.conv_dropout1           Dropout             (1, 64, 23, 23)                    0
+net.conv2_1                 Conv2d              (1, 128, 23, 23)              73,856
+net.relu_conv2_1            ReLU                (1, 128, 23, 23)                   0
+net.conv2_2                 Conv2d              (1, 128, 21, 21)             147,584
+net.relu_conv2_2            ReLU                (1, 128, 21, 21)                   0
+net.conv2_3                 Conv2d              (1, 218, 21, 21)             251,354
+net.relu_conv2_3            ReLU                (1, 218, 21, 21)                   0
+net.conv2_4                 Conv2d              (1, 218, 19, 19)             427,934
+net.relu_conv2_4            ReLU                (1, 218, 19, 19)                   0
+net.pool2                   MaxPool2d           (1, 218, 9, 9)                     0
+net.conv_dropout2           Dropout             (1, 218, 9, 9)                     0
+net.flatten                 Flatten             (1, 17658)                         0
+net.fc1                     Linear              (1, 1024)                 18,082,816
+net.relu_fc1                ReLU                (1, 1024)                          0
+net.fc_dropout1             Dropout             (1, 1024)                          0
+net.fc3_7ways_softmax       Linear              (1, 7)                         7,175
+Total params: 19,028,287  (trainable: 19,028,287)
+Epoch 1/15 - 22.1s - loss: 2.4072 - val_loss: 1.8012 - acc: 0.2375 - val_acc: 0.3196
+Epoch 2/15 - 23.1s - loss: 1.7019 - val_loss: 1.6035 - acc: 0.3279 - val_acc: 0.3812
+Epoch 3/15 - 22.4s - loss: 1.5932 - val_loss: 1.4803 - acc: 0.3809 - val_acc: 0.4352
+Epoch 4/15 - 22.1s - loss: 1.5059 - val_loss: 1.4091 - acc: 0.4242 - val_acc: 0.4720
+Epoch 5/15 - 22.2s - loss: 1.4085 - val_loss: 1.3278 - acc: 0.4615 - val_acc: 0.5052
+Epoch 6/15 - 22.4s - loss: 1.3197 - val_loss: 1.2690 - acc: 0.5013 - val_acc: 0.5291
+Epoch 7/15 - 22.3s - loss: 1.2352 - val_loss: 1.2266 - acc: 0.5360 - val_acc: 0.5400
+Epoch 8/15 - 22.2s - loss: 1.1507 - val_loss: 1.1989 - acc: 0.5733 - val_acc: 0.5506
+Epoch 9/15 - 22.2s - loss: 1.0682 - val_loss: 1.1847 - acc: 0.6057 - val_acc: 0.5598
+Epoch 10/15 - 22.3s - loss: 0.9604 - val_loss: 1.1945 - acc: 0.6465 - val_acc: 0.5575
+Epoch 11/15 - 22.4s - loss: 0.8564 - val_loss: 1.1823 - acc: 0.6902 - val_acc: 0.5804
+Epoch 12/15 - 22.3s - loss: 0.7440 - val_loss: 1.1828 - acc: 0.7313 - val_acc: 0.5896
+Epoch 13/15 - 22.3s - loss: 0.6382 - val_loss: 1.2118 - acc: 0.7730 - val_acc: 0.5837
+Epoch 14/15 - 22.3s - loss: 0.5505 - val_loss: 1.2587 - acc: 0.8059 - val_acc: 0.5926
+Epoch 15/15 - 22.2s - loss: 0.4534 - val_loss: 1.3043 - acc: 0.8385 - val_acc: 0.5904
+> training time is 5.5791 minutes
+Test loss: 1.3042624227247985
+Test accuracy: 0.5904151574254667

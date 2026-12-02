@@ -1,0 +1,22 @@
+X_train shape: (12432, 3, 64, 64)
+12432 train samples
+5328 test samples
+Layer                       Type                Output shape                 Param #
+get_conv.conv1              Conv2d              (1, 10, 64, 64)                  280
+get_conv.conv2              Conv2d              (1, 10, 64, 64)                  910
+get_conv.pool               MaxPool2d           (1, 10, 8, 8)                      0
+get_conv.drop1              Dropout             (1, 10, 8, 8)                      0
+get_conv.dense1             Conv2d              (1, 128, 1, 1)                82,048
+get_conv.drop2              Dropout             (1, 128, 1, 1)                     0
+get_conv.dense2             Conv2d              (1, 1, 1, 1)                     129
+Total params: 83,367  (trainable: 83,367)
+Epoch 1/5 - 1.9s - loss: 0.5365 - val_loss: 0.1665 - acc: 0.4383 - val_acc: 0.8551
+Epoch 2/5 - 1.5s - loss: 0.1587 - val_loss: 0.0905 - acc: 0.8740 - val_acc: 0.9274
+Epoch 3/5 - 1.5s - loss: 0.1017 - val_loss: 0.0778 - acc: 0.9252 - val_acc: 0.9360
+Epoch 4/5 - 1.5s - loss: 0.0847 - val_loss: 0.0772 - acc: 0.9378 - val_acc: 0.9381
+Epoch 5/5 - 1.5s - loss: 0.0733 - val_loss: 0.0464 - acc: 0.9483 - val_acc: 0.9670
+> training time is 0.1309 minutes
+Test score: 0.046384586698121136
+Test accuracy: 0.9669669669669669
+Sign accuracy: 0.9846096096096096
+heatmap shape: (83, 153) so vi tri > nguong: 13
