@@ -86,7 +86,7 @@ kaggle kernels output vtnglong/nhom18-mon-an-vn-huan-luyen -p ket_qua_kaggle
 ```
 
 ## Checkpoint và demo
-Checkpoint (`checkpoints/E*_seed*.pt`, tổng khoảng 518 MB, E1 seed 42 khoảng 43 MB) không đưa lên GitHub; có trong tệp zip nộp bài. `suy_luan.py` và `demo.py` đọc `checkpoints/E1_seed42.pt` (đổi bằng `--thi_nghiem`, `--seed`, `--checkpoint`). Demo chạy được trên CPU; mở địa chỉ in ra trên terminal (mặc định http://127.0.0.1:7860).
+Checkpoint (`checkpoints/E*_seed*.pt`, 13 tệp, tổng khoảng 518 MB) không đưa lên GitHub; tệp zip nộp bài chứa E1 seed 42 (khoảng 43 MB, đủ cho demo và suy luận), các checkpoint còn lại gửi khi giảng viên cần. `suy_luan.py` và `demo.py` đọc `checkpoints/E1_seed42.pt` (đổi bằng `--thi_nghiem`, `--seed`, `--checkpoint`). Demo chạy được trên CPU; mở địa chỉ in ra trên terminal (mặc định http://127.0.0.1:7860).
 
 ## Thành viên
 | Họ tên | MSSV | Vai trò | Công việc | Đóng góp |

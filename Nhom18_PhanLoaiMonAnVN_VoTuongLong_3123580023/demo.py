@@ -12,7 +12,7 @@ import torch
 
 from cau_hinh import TEN_HIEN_THI
 from grad_cam import grad_cam
-from suy_luan import anh_dau_vao, doc_ten_lop, nap_mo_hinh
+from suy_luan import THU_MUC_CHECKPOINT, anh_dau_vao, doc_ten_lop, nap_mo_hinh
 
 MO_HINH = {}
 
@@ -23,13 +23,18 @@ def lay_mo_hinh(ma, seed):
     return MO_HINH[(ma, seed)]
 
 
-def nhan_dang(anh_pil, hien_grad_cam, ma, seed):
+def cac_checkpoint():
+    return sorted(f.stem for f in THU_MUC_CHECKPOINT.glob("E*_seed*.pt"))
+
+
+def nhan_dang(anh_pil, hien_grad_cam, ten_checkpoint):
     if anh_pil is None:
         return {}, None
     duong_dan = Path(tempfile.gettempdir()) / "anh_tai_len.png"
     anh_pil.convert("RGB").save(duong_dan)
     lop = doc_ten_lop()
     anh, x = anh_dau_vao(duong_dan)
+    ma, seed = ten_checkpoint.split("_seed")
     mo_hinh = lay_mo_hinh(ma, int(seed))
     ban_do, lop_du_doan, _ = grad_cam(mo_hinh, x.clone().requires_grad_(True))
     with torch.no_grad():
@@ -50,13 +55,14 @@ def tao_giao_dien():
                 anh_vao = gr.Image(type="pil", label="Ảnh món ăn")
                 hien_cam = gr.Checkbox(value=True, label="Hiện vùng mô hình chú ý (Grad-CAM)")
                 with gr.Accordion("Tùy chọn mô hình", open=False):
-                    ma = gr.Dropdown(["E1", "E2", "E3", "E0"], value="E1", label="Thí nghiệm (E1 = mô hình đầy đủ)")
-                    seed = gr.Dropdown([42, 43, 44], value=42, label="Seed")
+                    danh_sach = cac_checkpoint()
+                    ten_cp = gr.Dropdown(danh_sach, value="E1_seed42" if "E1_seed42" in danh_sach else danh_sach[0],
+                                         label="Checkpoint (E1 = mô hình đầy đủ)")
                 nut = gr.Button("Nhận diện", variant="primary")
             with gr.Column():
                 nhan = gr.Label(num_top_classes=5, label="Kết quả")
                 anh_ra = gr.Image(label="Vùng chú ý")
-        nut.click(nhan_dang, [anh_vao, hien_cam, ma, seed], [nhan, anh_ra])
+        nut.click(nhan_dang, [anh_vao, hien_cam, ten_cp], [nhan, anh_ra])
     return giao_dien
 
 
