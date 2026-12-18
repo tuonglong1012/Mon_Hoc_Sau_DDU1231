@@ -4,4 +4,8 @@ numpy
 pandas
 matplotlib
 Pillow
+scikit-learn
+gradio
+python-docx
+python-pptx
 kaggle

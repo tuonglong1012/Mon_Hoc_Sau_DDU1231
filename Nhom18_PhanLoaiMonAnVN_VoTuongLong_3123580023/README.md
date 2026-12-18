@@ -51,6 +51,10 @@ Chi tiết: [ket_qua/bang_tong_hop.csv](ket_qua/bang_tong_hop.csv), [ket_qua/pha
 | `chay_thi_nghiem.py` | Chạy các thí nghiệm theo mã + seed, tổng hợp `tong_hop.csv` |
 | `phan_tich.py` | Bảng mean ± std, trả lời RQ, đường học, ma trận nhầm lẫn, F1 theo lớp |
 | `grad_cam.py` | Ví dụ đúng/sai và Grad-CAM (E1 so với E2), tải ảnh mẫu từ Kaggle |
+| `suy_luan.py` | Suy luận ảnh bằng checkpoint, in 5 lớp xác suất cao nhất |
+| `demo.py` | Ứng dụng Gradio: tải ảnh, top-5, vùng chú ý Grad-CAM |
+| `tao_bao_cao.py`, `word_tien_ich.py` | Sinh báo cáo Word từ nhật ký thí nghiệm (số liệu không chép tay) |
+| `tao_slide_poster.py` | Sinh slide và poster (PowerPoint) |
 | `kaggle/eda_chia/` | Kernel Kaggle chạy tách dữ liệu + EDA |
 | `kaggle/huan_luyen/` | Kernel Kaggle GPU chạy huấn luyện |
 | `du_lieu_chia/` | File chia dữ liệu + thống kê |
@@ -68,6 +72,10 @@ python chay_thi_nghiem.py --du_lieu <thu_muc_dataset>
 python chay_thi_nghiem.py --du_lieu <thu_muc_dataset> --thi_nghiem E1 --seed 42
 python phan_tich.py
 python grad_cam.py
+python suy_luan.py anh.jpg
+python demo.py
+python tao_bao_cao.py
+python tao_slide_poster.py
 ```
 
 Chạy trên Kaggle từ máy cá nhân (cần `~/.kaggle/kaggle.json`):
@@ -76,6 +84,14 @@ kaggle kernels push -p kaggle/eda_chia
 kaggle kernels push -p kaggle/huan_luyen --accelerator NvidiaTeslaT4
 kaggle kernels output vtnglong/nhom18-mon-an-vn-huan-luyen -p ket_qua_kaggle
 ```
+
+## Checkpoint và demo
+Checkpoint (`checkpoints/E*_seed*.pt`, tổng khoảng 518 MB, E1 seed 42 khoảng 43 MB) không đưa lên GitHub; có trong tệp zip nộp bài. `suy_luan.py` và `demo.py` đọc `checkpoints/E1_seed42.pt` (đổi bằng `--thi_nghiem`, `--seed`, `--checkpoint`). Demo chạy được trên CPU; mở địa chỉ in ra trên terminal (mặc định http://127.0.0.1:7860).
+
+## Thành viên
+| Họ tên | MSSV | Vai trò | Công việc | Đóng góp |
+|---|---|---|---|---|
+| Võ Tường Long | 3123580023 | Nhóm trưởng (nhóm 1 người) | Đề tài, RQ, dữ liệu, pipeline PyTorch, huấn luyện Kaggle, phân tích, demo, báo cáo, slide, poster | 100% |
 
 ## Ghi nhận
 Mã nguồn được viết với hỗ trợ của công cụ AI (Claude); sinh viên kiểm tra, chạy và phân tích kết quả.
