@@ -259,8 +259,7 @@ def tao_slide(tt, rq, phan_tich):
         "30VNFoods, IEEE Xplore 9530774; Kaggle quandang/vietnamese-foods (CC BY-NC-SA 4.0).",
         "He et al., Deep Residual Learning for Image Recognition, CVPR 2016. Deng et al., ImageNet, CVPR 2009.",
         "Selvaraju et al., Grad-CAM, ICCV 2017. Loshchilov và Hutter, AdamW, ICLR 2019. Smith và Topin, OneCycle, 2018.",
-        "Trọng số torchvision ResNet18 IMAGENET1K_V1; PyTorch; Gradio.",
-        "Mã nguồn và báo cáo được viết với hỗ trợ của công cụ AI (Claude); sinh viên chạy thí nghiệm, kiểm tra và chịu trách nhiệm về nội dung."], co=24, gach=True)
+        "Trọng số torchvision ResNet18 IMAGENET1K_V1; PyTorch; Gradio."], co=24, gach=True)
     pr.save(FILE_SLIDE)
 
 

@@ -92,6 +92,3 @@ Checkpoint (`checkpoints/E*_seed*.pt`, 13 tệp, tổng khoảng 518 MB) không 
 | Họ tên | MSSV | Vai trò | Công việc | Đóng góp |
 |---|---|---|---|---|
 | Võ Tường Long | 3123580023 | Nhóm trưởng (nhóm 1 người) | Đề tài, RQ, dữ liệu, pipeline PyTorch, huấn luyện Kaggle, phân tích, demo, báo cáo, slide, poster | 100% |
-
-## Ghi nhận
-Mã nguồn được viết với hỗ trợ của công cụ AI (Claude); sinh viên kiểm tra, chạy và phân tích kết quả.

@@ -423,7 +423,6 @@ def tai_lieu_tham_khao(doc):
         "Trọng số torchvision ResNet18_Weights.IMAGENET1K_V1 (thư viện torchvision của PyTorch).",
         "A. Abid et al. Gradio: Hassle-Free Sharing and Testing of ML Models in the Wild. 2019 (arXiv:1906.02569).",
         "N. Krawetz. Kind of Like That (thuật toán dHash). Blog Hacker Factor, 2013.",
-        "Công cụ AI: Claude (Anthropic) hỗ trợ viết mã nguồn và soạn báo cáo; sinh viên kiểm tra, chạy thí nghiệm và chịu trách nhiệm về nội dung.",
     ]
     for i, m in enumerate(cac_muc, 1):
         doan(doc, f"[{i}] {m}")
@@ -436,8 +435,6 @@ def thanh_vien(doc):
          "Chọn đề tài và dữ liệu, thiết kế RQ và ma trận thí nghiệm, tách dữ liệu và EDA, viết pipeline PyTorch, huấn luyện trên Kaggle, "
          "phân tích kết quả, demo, báo cáo, slide, poster", "100%"],
     ], do_rong=[2.8, 2.6, 2.6, 6.2, 1.8], chu_nho=True)
-    doan(doc, "Mã nguồn và báo cáo được viết với hỗ trợ của công cụ AI (Claude); sinh viên chịu trách nhiệm về thiết kế thí nghiệm, "
-              "kết quả và kết luận.")
 
 
 def phu_luc(doc):
