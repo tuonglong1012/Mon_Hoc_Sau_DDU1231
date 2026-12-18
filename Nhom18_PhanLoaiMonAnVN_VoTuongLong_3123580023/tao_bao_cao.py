@@ -1,6 +1,4 @@
 import json
-from datetime import date
-
 import numpy as np
 from docx import Document
 from docx.shared import Pt
@@ -22,7 +20,7 @@ TEN_DE_TAI = "Phân loại món ăn Việt Nam từ ảnh bằng CNN: so sánh t
 TEN_FILE = "Nhom18_PhanLoaiMonAnVN_VoTuongLong_3123580023_BaoCao.docx"
 NHANH = "DoAn_PhanLoaiMonAnVN"
 REPO = "https://github.com/tuonglong1012/Mon_Hoc_Sau_DDU1231"
-THU_MUC_RA = THU_MUC.parent.parent
+THU_MUC_RA = THU_MUC.parent.parent.parent / "Cuối kỳ"
 TEN_CAU_HINH = {"E0": "E0 – CNN nhỏ (baseline)", "E1": "E1 – Full", "E2": "E2 – bỏ pretrained", "E3": "E3 – bỏ augmentation",
                 "E4": "E4 – đóng băng backbone", "E5": "E5 – Full, 20% train", "E6": "E6 – bỏ pretrained, 20% train"}
 
@@ -86,7 +84,7 @@ def trang_bia(doc):
         r.bold = i < 2
         t.rows[i].cells[0].width = Cm(6)
         t.rows[i].cells[1].width = Cm(10)
-    dong_bia(doc, f"TP. Hồ Chí Minh, tháng {date.today().month} năm {date.today().year}", 13, dam=False,
+    dong_bia(doc, "TP. Hồ Chí Minh, ngày 10 tháng 12 năm 2026", 13, dam=False,
              nghieng=True, truoc=70)
     doc.add_section(WD_SECTION.NEW_PAGE)
     bia = doc.sections[0]

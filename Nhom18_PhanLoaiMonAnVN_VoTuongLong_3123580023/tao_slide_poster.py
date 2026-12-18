@@ -9,7 +9,7 @@ from pptx.util import Cm, Pt
 from cau_hinh import THU_MUC_HINH, THU_MUC_KET_QUA
 from phan_tich import bang_tong_hop, doc_ket_qua, tra_loi_rq
 
-THU_MUC_RA = __import__("pathlib").Path(__file__).resolve().parent.parent.parent
+THU_MUC_RA = __import__("pathlib").Path(__file__).resolve().parent.parent.parent.parent / "Cuối kỳ"
 FILE_SLIDE = THU_MUC_RA / "Nhom18_PhanLoaiMonAnVN_VoTuongLong_3123580023_Slide.pptx"
 FILE_POSTER = THU_MUC_RA / "Nhom18_PhanLoaiMonAnVN_VoTuongLong_3123580023_Poster.pptx"
 XANH = RGBColor(0x1F, 0x3A, 0x5F)
