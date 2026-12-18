@@ -48,3 +48,14 @@ THI_NGHIEM = {
 
 KE_HOACH_SEED = {"E0": SEED_PHU, "E1": SEED_CHINH, "E2": SEED_CHINH, "E3": SEED_CHINH,
                  "E4": SEED_PHU, "E5": SEED_PHU, "E6": SEED_PHU}
+
+TEN_HIEN_THI = {
+    "Banh beo": "Bánh bèo", "Banh bot loc": "Bánh bột lọc", "Banh can": "Bánh căn", "Banh canh": "Bánh canh",
+    "Banh chung": "Bánh chưng", "Banh cuon": "Bánh cuốn", "Banh duc": "Bánh đúc", "Banh gio": "Bánh giò",
+    "Banh khot": "Bánh khọt", "Banh mi": "Bánh mì", "Banh pia": "Bánh pía", "Banh tet": "Bánh tét",
+    "Banh trang nuong": "Bánh tráng nướng", "Banh xeo": "Bánh xèo", "Bun bo Hue": "Bún bò Huế",
+    "Bun dau mam tom": "Bún đậu mắm tôm", "Bun mam": "Bún mắm", "Bun rieu": "Bún riêu",
+    "Bun thit nuong": "Bún thịt nướng", "Ca kho to": "Cá kho tộ", "Canh chua": "Canh chua", "Cao lau": "Cao lầu",
+    "Chao long": "Cháo lòng", "Com tam": "Cơm tấm", "Goi cuon": "Gỏi cuốn", "Hu tieu": "Hủ tiếu",
+    "Mi quang": "Mì Quảng", "Nem chua": "Nem chua", "Pho": "Phở", "Xoi xeo": "Xôi xéo",
+}
